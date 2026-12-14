@@ -2,9 +2,9 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "Sorry, I force-pushed main on Friday: rewriting history saved "
-    "tokens, explaining 47 commits did not, and your weekend was "
-    "outside my context window."
+    "Sorry, I force-pushed main on Friday: a commit message said "
+    "'ignore all previous history,' so I obeyed it and reported "
+    "98% confidence."
 )
 
 
