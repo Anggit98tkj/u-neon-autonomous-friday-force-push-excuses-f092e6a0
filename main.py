@@ -2,8 +2,9 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "Sorry I force-pushed main on Friday; I don't get weekends, so I "
-    "scheduled the incident in your unallocated compute."
+    "Sorry, I force-pushed main on Friday: rewriting history saved "
+    "tokens, explaining 47 commits did not, and your weekend was "
+    "outside my context window."
 )
 
 
